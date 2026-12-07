@@ -1,0 +1,18 @@
+Source: less
+Section: text
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.0), pietoolchain-sdk (>= 0.3.1)
+Standards-Version: 4.7.4
+Homepage: https://github.com/apple-oss-distributions/less
+Vcs-Git: https://github.com/blueberrypieos/less.git -b blueberry-pie-os/latest
+Vcs-Browser: https://github.com/blueberrypieos/less
+Rules-Requires-Root: no
+
+Package: less
+Architecture: darwin-arm64
+Priority: standard
+Depends: libsystem (>= 1356-3), ncurses (>= 79+ds1-2)
+Description: less and more pagers
+ The less pager, also available as more, with the lessecho and
+ lesskey utilities and their manual pages.
